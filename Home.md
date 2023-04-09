@@ -15,7 +15,8 @@
 |**GET**|/api/counselor/{ID}|ID에 해당하는 상담자 객체 반환|
    
 ---
-### 사용자 회원가입 **POST** /api/user/register
+### 사용자 회원가입 
+**POST** /api/user/register
 Request parameters
 |Parameter|Type|Description|
 |---|-----|---|
@@ -40,7 +41,8 @@ Request parameters
 }
 ```
 ---
-### 상담자 회원가입 **POST** /api/counselor/register
+### 상담자 회원가입 
+**POST** /api/counselor/register
 Request parameters
 |Parameter|Type|Description|
 |---|-----|---|
@@ -66,7 +68,8 @@ Request parameters
 }
 ```
 ---
-### 로그인 **POST** /api/login
+### 로그인 
+**POST** /api/login
 Request parameters
 |Parameter|Type|Description|
 |---|-----|---|
@@ -88,7 +91,8 @@ Request parameters
 }
 ```
 ---
-### 아이디 중복 확인 **GET** /api/check_ID/{ID}   
+### 아이디 중복 확인 
+**GET** /api/check_ID/{ID}   
 ID 존재 시
 ```json
 {
