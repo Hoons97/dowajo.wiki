@@ -25,6 +25,7 @@ Request parameters
 |name|string|이름|
 |nickname|string|별명|
 |birth|string(Date)|생년월일|
+|phone_num|string|전화번호|
 
 성공 시
 ```json
@@ -51,7 +52,10 @@ Request parameters
 |name|string|이름|
 |nickname|string|별명|
 |birth|string(Date)|생년월일|
+|phone_num|string|전화번호|
+|category|string|분야|
 |intro|string|자기 소개|
+
 
 성공 시
 ```json
