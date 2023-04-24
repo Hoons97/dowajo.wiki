@@ -25,7 +25,7 @@ Request parameters
 |name|string(50)|이름|
 |nickname|string(50)|별명|
 |birth|string(Date)|생년월일|
-|phone_num|string(15)|전화번호|
+|phonenum|string(15)|전화번호|
 
 성공 시
 ```json
@@ -52,8 +52,8 @@ Request parameters
 |name|string(50)|이름|
 |nickname|string(50)|별명|
 |birth|string(Date)|생년월일|
-|phone_num|string(15)|전화번호|
-|category|string(ENUM: 학업, 진로, 건강, 심리, 법률, 투자, 기타)|분야|
+|phonenum|string(15)|전화번호|
+|field|string(ENUM: 학업, 진로, 건강, 심리, 법률, 투자, 기타)|분야|
 |intro|string|자기 소개|
 
 
