@@ -118,9 +118,15 @@ Request parameters (Form Data)
 |Parameter|Type|Description|
 |---|-----|---|
 |img|File(image)|상담사의 프로필 사진|
-성공 시 Status:200
+
+성공 시 Status==200
+{url : 저장된 사진의 주소}
 ```json
 {
 "url" : "/img/free-icon-servers-6224001682358060905.png",
-// url : 저장된 사진의 주소
 }
+
+실패 시 Status!=200
+```text
+에러 이름 : 에러 설명
+```
