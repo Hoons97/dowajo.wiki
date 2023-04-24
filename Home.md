@@ -56,6 +56,7 @@ Request parameters
 |phonenum|string(15)|전화번호|
 |field|string(ENUM: 학업, 진로, 건강, 심리, 법률, 투자, 기타)|분야|
 |intro|string|자기 소개|
+|url|string(200)|저장된 프로필 사진의 url|
 
 
 성공 시
