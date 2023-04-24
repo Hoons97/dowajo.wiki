@@ -125,6 +125,7 @@ Request parameters (Form Data)
 {
 "url" : "/img/free-icon-servers-6224001682358060905.png",
 }
+```
 
 실패 시 Status!=200
 ```text
