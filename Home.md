@@ -20,12 +20,12 @@
 Request parameters
 |Parameter|Type|Description|
 |---|-----|---|
-|id|string|사용할 이메일 ID|
-|pwd|string|비밀번호|
-|name|string|이름|
-|nickname|string|별명|
+|email|string(50)|사용할 이메일 ID|
+|password|string|비밀번호|
+|name|string(50)|이름|
+|nickname|string(50)|별명|
 |birth|string(Date)|생년월일|
-|phone_num|string|전화번호|
+|phone_num|string(15)|전화번호|
 
 성공 시
 ```json
@@ -47,13 +47,13 @@ Request parameters
 Request parameters
 |Parameter|Type|Description|
 |---|-----|---|
-|id|string|사용할 이메일 ID|
-|pwd|string|비밀번호|
-|name|string|이름|
-|nickname|string|별명|
+|email|string(50)|사용할 이메일 ID|
+|password|string|비밀번호|
+|name|string(50)|이름|
+|nickname|string(50)|별명|
 |birth|string(Date)|생년월일|
-|phone_num|string|전화번호|
-|category|string|분야|
+|phone_num|string(15)|전화번호|
+|category|string(ENUM: 학업, 진로, 건강, 심리, 법률, 투자, 기타)|분야|
 |intro|string|자기 소개|
 
 
