@@ -5,6 +5,7 @@
 |**POST**|/api/counselor/register|상담자 회원가입|
 |**GET**|/api/check_ID/{ID}|아이디 중복 여부 확인|
 |**POST**|/api/login|로그인|
+|**POST**|/api/counselor/img|상담자 사진 업로드|
 
 ## 확인용 API
 |종류|주소|설명|
@@ -111,3 +112,15 @@ ID 없을 시
 }
 ```
 
+### 상담자 사진 업로드
+**POST** /api/counselor/img 
+Request parameters (Form Data)
+|Parameter|Type|Description|
+|---|-----|---|
+|img|File(image)|상담사의 프로필 사진|
+성공 시 Status:200
+```json
+{
+"url" : "/img/free-icon-servers-6224001682358060905.png",
+// url : 저장된 사진의 주소
+}
