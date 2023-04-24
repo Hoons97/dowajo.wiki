@@ -5,6 +5,7 @@
 |**POST**|/api/counselor/register|상담자 회원가입|
 |**POST**|/api/login|로그인|
 |**POST**|/api/counselor/img|상담자 사진 업로드|
+|**GET**|/api/logout|현재 세션에서 로그아웃|
 
 ## 확인용 API
 |종류|주소|설명|
