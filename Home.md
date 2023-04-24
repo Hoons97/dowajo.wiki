@@ -3,7 +3,6 @@
 |---|-----|---|
 |**POST**|/api/user/register|사용자 회원가입|
 |**POST**|/api/counselor/register|상담자 회원가입|
-|**GET**|/api/check_ID/{ID}|아이디 중복 여부 확인|
 |**POST**|/api/login|로그인|
 |**POST**|/api/counselor/img|상담자 사진 업로드|
 
@@ -97,21 +96,7 @@ Request parameters
 }
 ```
 ---
-### 아이디 중복 확인 
-**GET** /api/check_ID/{ID}   
-ID 존재 시
-```json
-{
-"exist" : true,
- "type" : "counselor"
-}
-```
-ID 없을 시
-```json
-{
-"exist" : false
-}
-```
+
 
 ### 상담자 사진 업로드
 **POST** /api/counselor/img 
